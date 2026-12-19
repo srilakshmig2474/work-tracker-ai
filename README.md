@@ -223,17 +223,6 @@ The following features can be considered for future versions:
 - Export productivity reports.
 - Advanced productivity analytics.
 
-## 📸 Screenshots
-
-Suggested screenshots:
-
-1. Dashboard
-2. Task Manager
-3. Daily Time Schedule
-4. Focus Timer
-5. Personal Notes
-6. AI Productivity Assistant
-
 
 👩‍💻 Author Guttula Sri Lakshmi
 
