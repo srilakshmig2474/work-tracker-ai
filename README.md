@@ -1,6 +1,6 @@
 # 🚀 WorkTracker AI – Smart Daily Productivity & Work Management
 
-\<p align="center">   \<strong>A smarter way to organize your day, manage tasks, and improve productivity.\</strong> \</p>
+A smarter way to organize your day, manage tasks, and improve productivity.
 
 ## 🌐 Live Demo
 
