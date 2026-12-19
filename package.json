@@ -1,0 +1,19 @@
+{
+  "name": "daily-work-tracker-ai",
+  "version": "1.0.0",
+  "description": "Modern AI-Powered Productivity and Daily Work Tracker Suite",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y http-server -p 3000 -c-1",
+    "dev": "npx -y http-server -p 3000 -c-1"
+  },
+  "keywords": [
+    "productivity",
+    "tracker",
+    "pomodoro",
+    "ai",
+    "timetable"
+  ],
+  "author": "Antigravity AI",
+  "license": "ISC"
+}

@@ -1,0 +1,99 @@
+Daily Work Tracker App – Full Project Prompt
+
+Create a modern AI-powered productivity and daily work tracker application for personal use.
+The application should help users manage their daily tasks, schedules, and focus time efficiently.
+
+Core Features
+1. Task Management System
+Users can:
+Add new tasks
+Edit tasks
+Mark tasks as completed
+Delete completed tasks
+Set task priority levels (High, Medium, Low)
+Completed tasks should move automatically to a “Completed Tasks” section.
+Tasks should display:
+Task name
+Due time
+Priority
+Completion status
+2. Daily Schedule Planner
+Create a daily timetable view.
+Users can assign tasks to specific time slots.
+Show:
+Current date
+Current day
+Upcoming tasks
+Schedule layout should look clean and easy to understand.
+
+Example:
+
+8:00 AM – Study DSA
+10:00 AM – Aptitude Practice
+2:00 PM – Build Project
+3. Focus Timer / Productivity Timer
+Include a built-in focus timer.
+Users can:
+Start timer
+Pause timer
+Reset timer
+Add Pomodoro-style focus sessions:
+25-minute work session
+5-minute break
+Show progress visually using a circular timer animation or progress bar.
+4. Live Clock & Time Tracking
+Display a live digital clock on the dashboard.
+Show:
+Current time
+Current date
+Day of the week
+Clock should update in real time.
+5. AI Productivity Assistant
+Add a simple AI assistant that:
+Suggests task priorities
+Reminds users of overdue tasks
+Gives motivational productivity tips
+Suggests best focus times based on completed work
+
+Example:
+
+“You completed 5 tasks today. Great productivity!”
+“High priority task is pending for 2 hours.”
+6. Dashboard UI
+
+Create a clean, modern, and minimal UI with:
+
+Sidebar navigation
+Dashboard cards
+Task statistics
+Progress tracking
+Smooth animations
+Dark mode support
+Additional Features
+Daily productivity score
+Task completion percentage
+Notifications/reminders
+Search tasks feature
+Calendar integration
+Mobile responsive design
+Technical Requirements
+Build using modern frontend technologies.
+Use responsive design for desktop and mobile.
+Store tasks locally or in a database.
+Fast and smooth user experience.
+Design Style
+Minimal
+Professional
+Productivity-focused
+Modern dashboard style
+Clean typography
+Soft colors and smooth animations
+Goal of the App
+
+The app should help users:
+
+Stay organized
+Finish tasks on time
+Improve productivity
+Track daily work efficiently
+Maintain focus during work sessions
